@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+chromadb
+sentence-transformers
+langchain-openai
+langgraph
+langchain-core
+typing-extensions
+pydantic
